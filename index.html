@@ -159,9 +159,11 @@ function renderWx(w){
   const load=async()=>{
     try{renderWx(await get('data/weather.json'))}catch(e){}
     try{
-      const d=await get('data/editions.json');
+      const ix=await get('data/index.json');
+      const files=(ix.files||[]).slice().sort().reverse().slice(0,8);
+      const list=(await Promise.all(files.map(f=>get('data/ed/'+f).catch(()=>null)))).filter(Boolean);
       clearTimeout(timer);
-      editions=(Array.isArray(d)?d:[]).sort((x,y)=>String(y.ts).localeCompare(String(x.ts))).slice(0,8);
+      editions=list.sort((x,y)=>String(y.ts).localeCompare(String(x.ts)));
       if(cur>=editions.length)cur=0;
       if(!editions.length)$('meta').textContent='Die erste Ausgabe erscheint um 5, 11 oder 17 Uhr.';
       render();
