@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chief Norman Command Briefing</title>
+<meta name="theme-color" content="#0b121c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Briefing"><link rel="apple-touch-icon" href="icons/icon-180.png"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="robots" content="noindex,nofollow"><meta name="claude:search" content="Persönliche Nachrichten-Übersicht in zwei Ausgaben pro Tag (morgens und abends). Oben die drei wichtigsten Meldungen, darunter Themen-Kacheln für Technologie, Medizin, Schweiz, Sport, Region, Luftfahrt und Entwicklungen. Meldungen lassen sich antippen und aufklappen. Ruhiges News-Reader-Layout.">
+<style>
+:root{color-scheme:dark;--bg:#0b121c;--card:#121b28;--ink:#b9c4d3;--mute:#7886a0;--line:#202c3e;--acc:#29b8a6;--hot:#d9a441}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header,main{max-width:760px;margin:0 auto;padding-left:16px;padding-right:16px}
+header{padding-top:20px;padding-bottom:4px}
+h1{font-size:30px;line-height:1.1;margin:0 0 6px;letter-spacing:.01em;font-weight:800}
+header{position:relative}
+.wx{position:absolute;top:14px;right:16px;display:flex;gap:10px;font-size:12px;color:var(--mute);text-align:center;line-height:1.2;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:5px 8px;opacity:.92}
+.wx[hidden]{display:none}
+.wx div span{display:block}
+.wx .ic{font-size:20px;line-height:1.1}
+.wx .d{font-weight:600;color:var(--ink)}
+h1{padding-right:120px}
+.rank{font-size:15px;font-weight:600;color:var(--hot);margin-bottom:4px}
+.sub{color:var(--mute);font-size:14px}
+.eds{display:flex;gap:8px;overflow-x:auto;margin-top:12px;padding-bottom:4px}
+.eds button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}
+.eds button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{padding-bottom:48px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:20px 0 4px}
+.back{border:0;background:none;color:var(--acc);font-size:15px;padding:8px 0;cursor:pointer}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding:6px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabbtn{all:unset;box-sizing:border-box;flex:none;cursor:pointer;position:relative;padding:9px 14px;border-radius:999px;font-size:15px;color:var(--mute);border:1px solid var(--line);background:var(--card)}
+.tabbtn[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.tabbtn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tabbtn .n{font-size:11px;margin-left:6px;opacity:.7}
+.tabbtn .dot{position:absolute;top:5px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--hot)}
+.sectionbody{padding-top:4px}
+.subs{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chip{all:unset;box-sizing:border-box;flex:none;cursor:pointer;padding:6px 12px;border-radius:10px;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line)}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600}
+.chip:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style>
+<header>
+  <div class="wx" id="wx" hidden aria-label="Wetter Gossau SG"></div>
+  <h1 id="greet">Chief Norman</h1>
+  <div class="rank" id="greet2">★ Command Briefing ★</div>
+  <div class="sub" id="meta">Lade …</div>
+  <div class="eds" id="eds" role="group" aria-label="Ausgaben"></div>
+</header>
+<style>
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.item.hot{border-left:4px solid var(--hot)}
+.item h3{font-size:16.5px;margin:0 0 4px;line-height:1.3}
+.item p{margin:0 0 8px;font-size:15px}
+.item .src{font-size:13px;color:var(--mute)}
+.item a{color:var(--acc);text-decoration:none}
+.tag{font-size:11px;font-weight:600;color:var(--hot);text-transform:uppercase;letter-spacing:.04em}
+.sec{font-size:11px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.head{all:unset;display:block;width:100%;cursor:pointer;box-sizing:border-box}
+.head:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:6px}
+.top{display:flex;gap:8px;align-items:center;margin-bottom:2px}
+.when{font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--acc)}
+.more{display:block;font-size:13px;color:var(--acc);margin-top:2px}
+.body{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.body[hidden]{display:none}
+.btn{display:inline-block;margin-left:6px;border:1px solid var(--acc);border-radius:8px;padding:4px 10px;font-weight:600}
+.empty{color:var(--mute);text-align:center;padding:24px 0}
+</style>
+<main id="main"><div class="empty">Noch keine Ausgabe vorhanden.</div></main>
+<script>
+const $=id=>document.getElementById(id);
+let editions=[],cur=0,view=-1,sub='';
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function fmt(ts){try{return new Date(ts).toLocaleString('de-CH',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'})}catch(e){return ts}}
+function card(it,label){
+  const c=el('article','item'+(it.important?' hot':''));
+  const head=el('button','head');head.type='button';head.setAttribute('aria-expanded','false');
+  const top=el('div','top');
+  if(label)top.appendChild(el('span','sec',label));
+  if(it.important&&!label)top.appendChild(el('span','tag','Wichtig'));
+  if(it.when)top.appendChild(el('span','when',it.when));
+  if(top.childNodes.length)head.appendChild(top);
+  head.appendChild(el('h3',null,it.headline||''));
+  if(it.summary)head.appendChild(el('p',null,it.summary));
+  head.appendChild(el('span','more','Mehr lesen ▾'));
+  c.appendChild(head);
+  const body=el('div','body');body.hidden=true;
+  String(it.detail||'Zu dieser Meldung gibt es keinen ausführlicheren Text.').split(/\n+/).forEach(t=>body.appendChild(el('p',null,t)));
+  const s=el('div','src');
+  s.appendChild(document.createTextNode((it.source||'')+' '));
+  if(it.url&&/^https:\/\//.test(it.url)){const a=el('a','btn','Artikel öffnen ↗');a.href=it.url;a.target='_blank';a.rel='noopener noreferrer';s.appendChild(a)}
+  body.appendChild(s);c.appendChild(body);
+  head.onclick=()=>{const o=body.hidden;body.hidden=!o;head.setAttribute('aria-expanded',o);head.querySelector('.more').textContent=o?'Weniger ▴':'Mehr lesen ▾'};
+  return c}
+function topThree(ed){
+  if(Array.isArray(ed.top)&&ed.top.length)return ed.top.slice(0,3).map(t=>({it:t,label:t.section||''}));
+  const out=[];(ed.sections||[]).forEach(s=>(s.items||[]).forEach(i=>{if(i.important&&out.length<3)out.push({it:i,label:s.title})}));return out}
+function render(){
+  const ed=editions[cur];
+  const eds=$('eds');eds.textContent='';
+  editions.forEach((e,i)=>{const b=el('button',null,fmt(e.ts));b.setAttribute('aria-pressed',i===cur);b.onclick=()=>{cur=i;view=-1;render()};eds.appendChild(b)});
+  const m=$('main');m.textContent='';
+  if(!ed){m.appendChild(el('div','empty','Noch keine Ausgabe vorhanden.'));return}
+  (()=>{let h=12;try{h=+new Date(ed.ts).toLocaleString('de-CH',{hour:'2-digit',hour12:false,timeZone:'Europe/Zurich'})}catch(e){}
+    const p=String(ed.period||'');
+    const k=/morgen/i.test(p)?0:/mittag/i.test(p)?1:/abend/i.test(p)?2:(h<10?0:h<15?1:2);
+    $('greet').textContent=['Guten Morgen, Chief Norman','Guten Tag, Chief Norman','Guten Abend, Chief Norman'][k];
+    $('greet2').textContent='Hier ist dein '+['Morgenbriefing','Mittagsbriefing','Abendbriefing'][k]})();
+  $('meta').textContent='Stand: '+fmt(ed.ts)+(ed.period?' · '+ed.period:'');
+  const secs=ed.sections||[];
+  if(view>=secs.length)view=-1;
+  m.appendChild(el('h2',null,'Die wichtigsten Meldungen'));
+  const t3=topThree(ed);
+  if(!t3.length)m.appendChild(el('div','empty','Heute keine grossen Ereignisse.'));
+  t3.forEach(x=>m.appendChild(card(x.it,x.label)));
+  m.appendChild(el('h2',null,'Themen'));
+  if(view<0)view=0;
+  const tabs=el('div','tabs');tabs.setAttribute('role','tablist');
+  secs.forEach((s,i)=>{
+    const n=(s.items||[]).length,h=(s.items||[]).some(x=>x.important);
+    const t=el('button','tabbtn');t.type='button';t.setAttribute('role','tab');t.setAttribute('aria-selected',view===i);
+    t.appendChild(document.createTextNode(s.title));
+    t.appendChild(el('span','n',n?String(n):'–'));
+    if(h)t.appendChild(el('span','dot'));
+    t.onclick=()=>{view=i;sub='';render();const r=document.querySelector('.tabs');r&&r.scrollIntoView({block:'start'})};
+    tabs.appendChild(t)});
+  m.appendChild(tabs);
+  let items=(secs[view]&&secs[view].items)||[];
+  const sports=[];items.forEach(i=>{if(i.sport&&!sports.includes(i.sport))sports.push(i.sport)});
+  if(sports.length>1){
+    if(sub&&!sports.includes(sub))sub='';
+    const sr=el('div','subs');
+    [''].concat(sports).forEach(sp=>{const b=el('button','chip',sp||'Alle');b.type='button';b.setAttribute('aria-pressed',sub===sp);
+      b.onclick=()=>{sub=sp;render()};sr.appendChild(b)});
+    m.appendChild(sr);
+    if(sub)items=items.filter(i=>i.sport===sub);
+  }
+  const w=el('div','sectionbody');
+  if(!items.length)w.appendChild(el('div','empty','Nichts Wichtiges in diesem Zeitraum.'));
+  items.forEach(it=>w.appendChild(card(it)));
+  m.appendChild(w);
+  const sel=tabs.querySelector('[aria-selected=true]');if(sel&&sel.scrollIntoView)sel.scrollIntoView({inline:'center',block:'nearest'});
+}
+const WX={clear:'☀️',partly_cloudy:'⛅',cloudy:'☁️',drizzle:'🌦️',rain:'🌧️',snow:'🌨️',sleet:'🌨️',thunderstorm:'⛈️',fog:'🌫️'};
+function renderWx(w){
+  const box=$('wx');box.textContent='';
+  if(!w||!w.today){box.hidden=true;return}
+  [['Heute',w.today],['Morgen',w.tomorrow]].forEach(([n,d])=>{if(!d)return;
+    const c=el('div');c.appendChild(el('span','d',n));c.appendChild(el('span','ic',WX[d.cond]||'🌡️'));
+    c.appendChild(el('span',null,Math.round(d.hi)+'° / '+Math.round(d.lo)+'°'));box.appendChild(c)});
+  box.title='Gossau SG'+(w.ts?' · '+fmt(w.ts):'');box.hidden=!box.childNodes.length}
+(async()=>{
+  const timer=setTimeout(()=>{if(!editions.length)$('meta').textContent='Daten konnten nicht geladen werden.'},10000);
+  const get=async u=>{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
+  const load=async()=>{
+    try{renderWx(await get('data/weather.json'))}catch(e){}
+    try{
+      const d=await get('data/editions.json');
+      clearTimeout(timer);
+      editions=(Array.isArray(d)?d:[]).sort((x,y)=>String(y.ts).localeCompare(String(x.ts))).slice(0,8);
+      if(cur>=editions.length)cur=0;
+      if(!editions.length)$('meta').textContent='Die erste Ausgabe erscheint um 5, 11 oder 17 Uhr.';
+      render();
+    }catch(e){if(!editions.length)$('meta').textContent='Fehler beim Laden.'}
+  };
+  await load();
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+})();
+</script>
+</body>
+</html>

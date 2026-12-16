@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#16294a"/><stop offset="1" stop-color="#0c1829"/></radialGradient>
+<linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="180" y1="320" x2="840" y2="700"><stop offset="0" stop-color="#6fe0d0"/><stop offset="1" stop-color="#1f9e92"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g transform="translate(-4 0)" fill="none" stroke="url(#gold)" stroke-width="62" stroke-linejoin="bevel" stroke-linecap="butt">
+<path d="M222 709 V321 L512 703 V321 L802 703 V321" />
+<path d="M222 709 V321"/>
+<path d="M802 703 V321"/>
+</g>
+</svg>
