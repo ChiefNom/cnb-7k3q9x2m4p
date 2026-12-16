@@ -10,6 +10,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.pic{display:block;width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin:0 0 10px;background:var(--line)}
 </style>
 </head>
 <body>
@@ -89,6 +90,7 @@ function card(it,label){
   head.appendChild(el('span','more','Mehr lesen ▾'));
   c.appendChild(head);
   const body=el('div','body');body.hidden=true;
+  if(it.image&&/^https:\/\//.test(it.image)){const im=document.createElement('img');im.className='pic';im.loading='lazy';im.alt='';im.referrerPolicy='no-referrer';im.onerror=()=>im.remove();im.src=it.image;body.appendChild(im)}
   String(it.detail||'Zu dieser Meldung gibt es keinen ausführlicheren Text.').split(/\n+/).forEach(t=>body.appendChild(el('p',null,t)));
   const s=el('div','src');
   s.appendChild(document.createTextNode((it.source||'')+' '));
