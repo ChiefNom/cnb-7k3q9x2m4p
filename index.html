@@ -162,7 +162,7 @@ function renderWx(w){
 (function(){
   const b=$('mode'),root=document.documentElement,tc=document.querySelector('meta[name=theme-color]');
   const apply=m=>{if(m==='tag')root.setAttribute('data-mode','tag');else root.removeAttribute('data-mode');
-    b.textContent=m==='tag'?'☾ Nacht':'☀ Tag';b.setAttribute('aria-label',m==='tag'?'Zum dunklen Modus wechseln':'Zum hellen Tagmodus wechseln');
+    b.textContent=m==='tag'?'☀ Tag':'☾ Nacht';b.setAttribute('aria-label',m==='tag'?'Zum dunklen Modus wechseln':'Zum hellen Tagmodus wechseln');
     if(tc)tc.setAttribute('content',m==='tag'?'#1d2b41':'#0b121c')};
   let m=root.getAttribute('data-mode')==='tag'?'tag':'nacht';apply(m);
   b.onclick=()=>{m=m==='tag'?'nacht':'tag';apply(m);try{localStorage.setItem('cnbMode',m)}catch(e){}};
