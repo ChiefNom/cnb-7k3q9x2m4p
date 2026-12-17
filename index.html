@@ -112,7 +112,7 @@ function render(){
     const k=/morgen/i.test(p)?0:/mittag/i.test(p)?1:/abend/i.test(p)?2:(h<10?0:h<15?1:2);
     $('greet').textContent=['Guten Morgen, Chief Norman','Guten Tag, Chief Norman','Guten Abend, Chief Norman'][k];
     $('greet2').textContent='Hier ist dein '+['Morgenbriefing','Mittagsbriefing','Abendbriefing'][k]})();
-  $('meta').textContent='Stand: '+fmt(ed.ts)+(ed.period?' · '+ed.period:'');
+  $('meta').textContent='';
   const secs=ed.sections||[];
   if(view>=secs.length)view=-1;
   m.appendChild(el('h2',null,'Die wichtigsten Meldungen'));
