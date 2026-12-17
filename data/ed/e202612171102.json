@@ -1,0 +1,309 @@
+{
+ "ts": "2026-12-17T10:02:55Z",
+ "period": "Mittagsausgabe",
+ "top": [],
+ "sections": [
+  {
+   "title": "Technologie",
+   "items": [
+    {
+     "headline": "Samsung baut drei neue Chipfabriken für 75 Mrd. USD in den USA",
+     "summary": "Samsung kündigt eine Grossinvestition in drei neue Fabs in den USA an.",
+     "detail": "Samsung plant laut ComputerBase den Bau von drei neuen Fabs in den USA.\nDas Investitionsvolumen liegt bei 75 Milliarden US-Dollar.",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/",
+     "important": false
+    },
+    {
+     "headline": "TSMC baut offiziell zweiten Fabrikcampus in den USA",
+     "summary": "TSMC bestätigt einen zweiten US-Fabrikcampus in Texas.",
+     "detail": "TSMC hat den Bau eines zweiten Fabrikcampus in den USA offiziell gemacht. Standort ist Texas.\nDie Auftaktinvestition wird laut ComputerBase auf 22,6 Mrd. US-Dollar beziffert (Angabe in der Zusammenfassung, nicht im Teaser verifiziert).",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/wirtschaft/nun-offiziell-tsmc-baut-zweiten-fabrikcampus-in-den-usa.100846/",
+     "important": false
+    },
+    {
+     "headline": "Micron liefert ab 2028 US-DRAM für Apple-Modems im Wert von 8,5 Mrd. USD",
+     "summary": "Apples 5G-Modems erhalten LPDDR5X aus US-Produktion.",
+     "detail": "Micron liefert ab 2028 LPDDR5X-Speicher für Apple-Modems.\nDer Auftrag hat einen Wert von 8,5 Milliarden US-Dollar; gefertigt wird im Werk Manassas.",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/arbeitsspeicher/apple-modems-erhalten-us-dram-micron-liefert-ab-2028-lpddr5x-im-wert-von-8-5-mrd-us-dollar.100864/",
+     "important": false
+    },
+    {
+     "headline": "Trump verspricht Xi zusätzliche Chip-Exporte nach China",
+     "summary": "Laut ComputerBase sollen die Chip-Exporte nach China ausgeweitet werden.",
+     "detail": "Trump verspricht dem chinesischen Präsidenten Xi mehr Chip-Exporte.\nZahlen nennt der Teaser nicht.",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/wirtschaft/mehr-chips-fuer-china-trump-verspricht-xi-zusaetzliche-exporte.100855/",
+     "important": false
+    },
+    {
+     "headline": "Microsoft streicht Legacy-BIOS aus Windows 11 und Windows Server",
+     "summary": "Mit kommenden Versionen entfällt der klassische BIOS-Start.",
+     "detail": "Microsoft beendet in den nächsten Versionen von Windows 11 und Windows Server die Unterstützung für das klassische BIOS.\nt3n berichtet, der Legacy-BIOS-Start solle ab 2027 nicht mehr funktionieren.",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/betriebssysteme/sicherheit-beim-startvorgang-microsoft-streicht-legacy-bios-aus-windows-11-und-server.100843/",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Medizin & Notfall",
+   "items": [
+    {
+     "headline": "GZO Spital Wetzikon: Leitung beantragt selber den Konkurs",
+     "summary": "Bei der Gerichtsverhandlung waren sich die Parteien einig, dass es nicht ohne Konkurs geht.",
+     "detail": "Bei der Verhandlung über die Zukunft des Regionalspitals Wetzikon waren sich die Parteien einig, dass kein Weg am Konkurs vorbeiführt.\nDie Spitalleitung beantragt den Konkurs nun selbst. Meldung vom 16.12.2026.",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/gzo-spital-wetzikon-die-letzten-positionsbezuege-20261216",
+     "important": false
+    },
+    {
+     "headline": "Masern in der Region Basel: Erkrankte Person war in drei Spitälern",
+     "summary": "Die Behörden suchen Kontaktpersonen.",
+     "detail": "In der Region Basel gab es in den letzten Tagen drei Masernfälle.\nEine erkrankte Person hielt sich in drei Basler Spitälern auf. Die Behörden suchen Kontaktpersonen. Meldung vom 16.12.2026.",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/an-masern-erkrankte-person-war-in-drei-basler-spitaelern-20261216",
+     "important": false
+    },
+    {
+     "headline": "Spital Thun: Verwaltungsratspräsident zur Informationspolitik nach Kader-Eklat",
+     "summary": "Thomas Straubhaar erklärt, warum seriöse Information wichtig ist.",
+     "detail": "Nach einem Eklat beim Kaderpersonal äussert sich Verwaltungsratspräsident Thomas Straubhaar zur Informationspolitik des Spitals Thun.\nSein Fazit: «Nicht alles ist für die Öffentlichkeit».",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/spital-thun-%C2%ABnicht-alles-ist-fuer-die-offentlichkeit%C2%BB-20261217",
+     "important": false
+    },
+    {
+     "headline": "Zürich: VPOD kritisiert zu geringen Teuerungsausgleich für Kantonsspitäler",
+     "summary": "Die Gewerkschaft hält den Lohnausgleich für zu tief.",
+     "detail": "Der VPOD kritisiert den Teuerungsausgleich für das Personal der kantonalen Spitäler im Kanton Zürich als zu gering. Meldung vom 16.12.2026.",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/zuerich-vpod-kritisiert-zu-geringen-teuerungsausgleich-fuer-kantonsspitaeler-20261216",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Schweiz",
+   "items": [
+    {
+     "headline": "Bilaterale III: Nationalrat will kein Ständemehr",
+     "summary": "Der Kampf ums Ständemehr zwischen National- und Ständerat spitzt sich zu.",
+     "detail": "Der Nationalrat will das EU-Vertragswerk nicht dem Ständemehr unterstellen.\nLaut SRF-Audiobeitrag vom 17.12. soll bei der Abstimmung zudem ein einfaches Volksmehr genügen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu",
+     "important": false
+    },
+    {
+     "headline": "EU-Debatte im Nationalrat: Trotz Redemarathon keine Erfolge für die SVP",
+     "summary": "Sechs Tage Debatte mit über 400 Zwischenfragen.",
+     "detail": "Die Debatte im Nationalrat dauerte sechs Tage mit über 400 Zwischenfragen.\nLaut SRF-Analyse erreichte die SVP damit nichts gegen die neuen EU-Verträge.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/eu-debatte-im-nationalrat-trotz-redemarathon-keine-erfolge-fuer-die-svp",
+     "important": false
+    },
+    {
+     "headline": "Bundesgericht: Parlament will keine internen Konflikte mehr hinnehmen",
+     "summary": "Das Bundesgericht machte zuletzt mit internen Konflikten Schlagzeilen.",
+     "detail": "Das Bundesgericht machte zuletzt mehr mit internen Konflikten Schlagzeilen als mit Leiturteilen.\nDas Parlament will das laut SRF nicht länger akzeptieren.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/turbulenzen-am-bundesgericht-parlament-akzeptiert-keinen-intrigantenstadl-in-lausanne",
+     "important": false
+    },
+    {
+     "headline": "Zollstreit mit den USA: Kommission stellt Mängel fest",
+     "summary": "Die Parlamentarische Aufsicht übt Kritik an den Verhandlungen.",
+     "detail": "Die Aufsichtskommission kritisiert unter anderem, dass Schweizer Wirtschaftsvertreter Zugang zu vertraulichen Informationen hatten.\nSRF spricht von einem gemischten Fazit zu den Zollverhandlungen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/goldbarren-und-rolex-fuer-trump-zollstreit-mit-den-usa-kommission-stellt-maengel-fest",
+     "important": false
+    },
+    {
+     "headline": "Nationalrat empfiehlt Nein zur Tierversuchsverbots-Initiative",
+     "summary": "Ein starres und pauschales Verbot lehnt der Nationalrat ab.",
+     "detail": "Der Nationalrat empfiehlt ein Nein zur Volksinitiative für ein Verbot von Tierversuchen.\nUnterstützung für die Initiative kam von den Grünen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/nein-zu-volksinitiative-nationalrat-will-kein-starres-und-pauschales-tierversuchsverbot",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Sport",
+   "items": [
+    {
+     "headline": "Ski Alpin: Abfahrt der Herren in Gröden",
+     "summary": "Eröffnen die Schweizer das Gröden-Wochenende mit einem Sieg?",
+     "detail": "Heute steht die Weltcup-Abfahrt der Herren in Gröden an. SRF überträgt im Livestream.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/resultcenter/live/ski/1856845",
+     "important": false,
+     "sport": "Heute",
+     "when": "Heute 11:45"
+    },
+    {
+     "headline": "Conference League: Lugano gegen Sint-Truidense",
+     "summary": "Lugano will zum Abschluss der Ligaphase in den Top 8 bleiben.",
+     "detail": "Sechste und letzte Runde der Ligaphase. SRF überträgt im Livestream.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/letzte-runde-conference-league-lugano-gegen-muedigkeit-und-abwehrbollwerk",
+     "important": false,
+     "sport": "Heute",
+     "when": "Heute 20:10"
+    },
+    {
+     "headline": "Conference League: Thun hat nur noch minimale Playoff-Chancen",
+     "summary": "Nur mit einem Sieg darf Thun noch hoffen.",
+     "detail": "Thun braucht im letzten Spiel der Ligaphase einen Sieg und Schützenhilfe, um die europäischen Playoffs noch zu erreichen. Liveticker bei SRF.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/sieg-und-schuetzenhilfe-noetig-thuns-minimale-chance-auf-die-europaeischen-playoffs",
+     "important": false,
+     "sport": "Heute",
+     "when": "Heute 21:00"
+    },
+    {
+     "headline": "Odermatt und von Allmen hoffen in Gröden auf Flow",
+     "summary": "Das Schweizer Top-Duo will wieder vorne mitfahren.",
+     "detail": "Marco Odermatt und Franjo von Allmen wollen in Gröden wieder vorne mitfahren.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/schweizer-top-duo-vor-groeden-odermatt-und-von-allmen-hoffen-auf-flow-statt-scheisstiming",
+     "important": false,
+     "sport": "Ski Alpin"
+    },
+    {
+     "headline": "Hector und Franzoni fallen aus, Saison für Miradoli vorbei",
+     "summary": "Mehrere Ausfälle im Ski-Weltcup.",
+     "detail": "SRF meldet Ausfälle von Hector und Franzoni; für Miradoli ist die Saison vorbei.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/ski-alpin/news-aus-dem-skisport-hector-und-franzoni-fallen-aus-saison-fuer-miradoli-vorbei",
+     "important": false,
+     "sport": "Ski Alpin"
+    },
+    {
+     "headline": "FC Basel verpflichtet Oliver Kreuzer als Sportdirektor",
+     "summary": "Der Super-League-Neunte verstärkt die sportliche Leitung.",
+     "detail": "Der FC Basel holt Oliver Kreuzer, der einst selbst beim FCB spielte, als Sportdirektor.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/fussball/super-league/er-spielte-einst-beim-fcb-basel-verpflichtet-oliver-kreuzer-als-sportdirektor",
+     "important": false,
+     "sport": "Fussball"
+    },
+    {
+     "headline": "Yamal als erster Profi mit 250 Mio. Euro Marktwert",
+     "summary": "Lamine Yamal löst Haaland an der Spitze ab.",
+     "detail": "Lamine Yamal ist der erste Profi mit einem Marktwert von 250 Millionen Euro und löst Erling Haaland an der Spitze ab.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/fussball/internationale-ligen/haaland-an-der-spitze-abgeloest-250-mio-euro-yamal-stellt-marktwert-rekord-auf",
+     "important": false,
+     "sport": "Fussball"
+    },
+    {
+     "headline": "Frédéric Vasseur gibt Amt als Ferrari-Teamchef ab",
+     "summary": "Als Grund nennt Ferrari persönliche Gründe.",
+     "detail": "Der 58-jährige Frédéric Vasseur ist nicht mehr Ferrari-Teamchef. Genannt werden persönliche Gründe.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/motorsport/formel-1/durchzogene-formel-1-saison-persoenliche-gruende-vasseur-gibt-amt-als-ferrari-teamchef-ab",
+     "important": false,
+     "sport": "Weitere"
+    },
+    {
+     "headline": "Handball-EM der Frauen: Halbfinalisten stehen fest",
+     "summary": "Die vier Halbfinalisten sind bekannt.",
+     "detail": "SRF Sport meldet, dass die Halbfinalisten an der Handball-EM der Frauen feststehen.",
+     "source": "SRF Sport",
+     "url": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-halbfinalisten-an-der-handball-em-der-frauen-bekannt",
+     "important": false,
+     "sport": "Weitere"
+    }
+   ]
+  },
+  {
+   "title": "Region TG/SG",
+   "items": []
+  },
+  {
+   "title": "Luftfahrt",
+   "items": [
+    {
+     "headline": "Swiss bereitet sich auf ihr 25-jähriges Bestehen 2027 vor",
+     "summary": "Aerotelegraph nennt mehr als 1,3 Millionen Flüge seit Gründung.",
+     "detail": "Swiss feiert 2027 ihren 25. Geburtstag und bereitet sich darauf vor.\nLaut aeroTELEGRAPH wurden seit Gründung mehr als 1,3 Millionen Flüge durchgeführt.",
+     "source": "aviation.direct",
+     "url": "https://aviation.direct/swiss-bereitet-sich-auf-ihr-25-jaehriges-bestehen-im-jahr-2027-vor",
+     "important": false
+    },
+    {
+     "headline": "Flughafen Zürich: Flugsicherung und Vorfeldkontrolle rücken zusammen",
+     "summary": "Der Tower auf Dock A wird ersetzt.",
+     "detail": "Im neuen Tower in Zürich sollen Flugsicherung und Vorfeldkontrolle künftig zusammen arbeiten. Der bisherige Tower auf Dock A wird ersetzt.",
+     "source": "cockpit.aero",
+     "url": "https://www.cockpit.aero/rubriken/detailseite/news/tower-zuerich-flugsicherung-und-vorfeldkontrolle-ruecken-zusammen",
+     "important": false
+    },
+    {
+     "headline": "Helvetic Airways nimmt erste Embraer E195-E2 aus neuer Bestellung in Betrieb",
+     "summary": "Die HB-AZM ist die erste Maschine der neuen Bestellung.",
+     "detail": "Helvetic Airways hat die HB-AZM, die erste Embraer E195-E2 aus der neuen Bestellung, in Betrieb genommen. Meldung vom 16.12.2026.",
+     "source": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/ticker/hb-azm-helvetic-airways-nimmt-erste-embraer-e195-e2-aus-neuer-bestellung-in-betrieb/xqb27w0",
+     "important": false
+    },
+    {
+     "headline": "Swiss und Aeropers starten ohne neuen GAV ins Jahr 2027",
+     "summary": "Die Pilotengewerkschaft und die Swiss haben keinen neuen Gesamtarbeitsvertrag.",
+     "detail": "Swiss und die Pilotengewerkschaft Aeropers beginnen 2027 ohne neuen Gesamtarbeitsvertrag. Meldung vom 15.12.2026.",
+     "source": "aviation.direct",
+     "url": "https://aviation.direct/swiss-und-pilotengewerkschaft-aeropers-starten-ohne-neuen-gesamtarbeitsvertrag-ins-jahr-2027",
+     "important": false
+    },
+    {
+     "headline": "Southwest übernimmt erste Boeing 737 Max 7 nach mehrjährigen Verzögerungen",
+     "summary": "Die Übernahme erfolgte am 15.12.2026 in Seattle.",
+     "detail": "Southwest Airlines hat ihre erste Boeing 737 Max 7 übernommen, nach mehrjährigen Verzögerungen. Die Übergabe fand am 15.12.2026 in Seattle statt.",
+     "source": "aviation.direct",
+     "url": "https://aviation.direct/southwest-airlines-uebernimmt-erste-boeing-737-max-7-nach-mehrjaehrigen-verzoegerungen",
+     "important": false
+    },
+    {
+     "headline": "Piloten von DHL-Tochter EAT streiken am 17. und 18. Dezember",
+     "summary": "Die Vereinigung Cockpit hat zum Streik aufgerufen.",
+     "detail": "Die Vereinigung Cockpit ruft die Piloten der DHL-Tochter European Air Transport zum Streik am 17. und 18. Dezember auf.",
+     "source": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/fracht/piloten-von-european-air-transport-legen-arbeit-nieder/j8c90sw",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Entwicklungen",
+   "items": [
+    {
+     "headline": "FDA lässt erstmals Bluttest für Dutzende Krebsarten zu",
+     "summary": "Der Test soll Lücken in der Krebsvorsorge schliessen.",
+     "detail": "Die US-Behörde FDA hat erstmals einen Bluttest zugelassen, der Dutzende Krebsarten gleichzeitig erkennen kann.\nLaut Medinside sind Experten uneins: Sechs sagten Ja, vier Nein. Meldung vom 16.12.2026.",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/ein-neuer-test-koennte-luecken-in-der-krebsvorsorge-schliessen-20261216",
+     "important": false
+    },
+    {
+     "headline": "Best Smart Hospitals: Fünf von 15 zeigen KI-Einsatz im Klinikalltag",
+     "summary": "Das bestplatzierte europäische Spital steht in Schweden.",
+     "detail": "Im Ranking der «Best Smart Hospitals» zeigen fünf der fünfzehn Spitäler, wie sie KI im Klinikalltag nutzen.\nDas bestplatzierte europäische Spital steht in Schweden. Meldung vom 16.12.2026.",
+     "source": "Medinside",
+     "url": "https://www.medinside.ch/de/ranking-weshalb-spitaeler-als-%C2%ABsmart%C2%BB-ausgezeichnet-werden-20261216",
+     "important": false
+    },
+    {
+     "headline": "249 GB grosses KI-Modell läuft auf einer GeForce RTX 3060",
+     "summary": "Das Projekt «Magnitude» nutzt die SSD neben RAM und VRAM.",
+     "detail": "Das Projekt Magnitude bringt ein 249 GB grosses KI-Modell auf eine GeForce RTX 3060.\nDazu wird die SSD zusätzlich zu RAM und VRAM genutzt.",
+     "source": "ComputerBase",
+     "url": "https://www.computerbase.de/news/apps/magnitude-249-gb-grosses-ki-modell-laeuft-auf-einer-geforce-rtx-3060.100841/",
+     "important": false
+    }
+   ]
+  }
+ ]
+}
