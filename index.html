@@ -145,7 +145,7 @@ function render(){
   if(!items.length)w.appendChild(el('div','empty','Nichts Wichtiges in diesem Zeitraum.'));
   items.forEach(it=>w.appendChild(card(it)));
   m.appendChild(w);
-  const sel=tabs.querySelector('[aria-selected=true]');if(sel&&sel.scrollIntoView)sel.scrollIntoView({inline:'center',block:'nearest'});
+  const sel=tabs.querySelector('[aria-selected=true]');if(sel)tabs.scrollLeft=sel.offsetLeft-(tabs.clientWidth-sel.offsetWidth)/2;
 }
 const WX={clear:'☀️',partly_cloudy:'⛅',cloudy:'☁️',drizzle:'🌦️',rain:'🌧️',snow:'🌨️',sleet:'🌨️',thunderstorm:'⛈️',fog:'🌫️'};
 function renderWx(w){
@@ -171,7 +171,9 @@ function renderWx(w){
       render();
     }catch(e){if(!editions.length)$('meta').textContent='Fehler beim Laden.'}
   };
+  try{history.scrollRestoration='manual'}catch(e){}
   await load();
+  window.scrollTo(0,0);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 })();
 </script>
