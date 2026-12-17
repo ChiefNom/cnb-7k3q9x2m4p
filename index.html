@@ -110,7 +110,7 @@ function render(){
   (()=>{let h=12;try{h=+new Date(ed.ts).toLocaleString('de-CH',{hour:'2-digit',hour12:false,timeZone:'Europe/Zurich'})}catch(e){}
     const p=String(ed.period||'');
     const k=/morgen/i.test(p)?0:/mittag/i.test(p)?1:/abend/i.test(p)?2:(h<10?0:h<15?1:2);
-    $('greet').textContent=['Guten Morgen, Chief Norman','Guten Tag, Chief Norman','Guten Abend, Chief Norman'][k];
+    {const g=$('greet');g.textContent=['Guten Morgen,','Guten Tag,','Guten Abend,'][k];g.appendChild(document.createElement('br'));g.appendChild(document.createTextNode('Chief Norman'))}
     $('greet2').textContent='Hier ist dein '+['Morgenbriefing','Mittagsbriefing','Abendbriefing'][k]})();
   $('meta').textContent='';
   const secs=ed.sections||[];
