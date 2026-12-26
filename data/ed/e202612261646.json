@@ -1,0 +1,118 @@
+{
+ "ts": "2026-12-26T15:46:37Z",
+ "period": "Abendausgabe (letzte 12 Std.)",
+ "top": [],
+ "sections": [
+  {
+   "title": "Technologie",
+   "items": []
+  },
+  {
+   "title": "Medizin & Notfall",
+   "items": [
+    {
+     "headline": "Warum werden Sanitäterinnen und Sanitäter angegriffen?",
+     "summary": "Rettungskräfte werden im Einsatz vermehrt angegriffen, SRF fragt nach den Gründen.",
+     "detail": "Rettungskräfte werden im Einsatz vermehrt angegriffen, SRF fragt nach den Gründen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-sanitaet-warum-werden-sanitaeterinnen-und-sanitaeter-angegriffen",
+     "important": false
+    },
+    {
+     "headline": "Volle Spitalnotfallstationen über die Festtage",
+     "summary": "Die Notfallstationen haben personell aufgestockt, trotzdem kann es zu langen Wartezeiten kommen.",
+     "detail": "Die Notfallstationen haben personell aufgestockt, trotzdem kann es zu langen Wartezeiten kommen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/volle-spitalnotfallstationen-wann-muss-ich-ueber-die-festtage-auf-den-notfall-und-wann-nicht",
+     "important": false
+    },
+    {
+     "headline": "Spitäler teils am Limit: Corona auf Mehrjahreshoch",
+     "summary": "Über 2700 Menschen dürften die Feiertage krank im Bett verbringen.",
+     "detail": "Über 2700 Menschen dürften die Feiertage krank im Bett verbringen.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
+     "important": false
+    },
+    {
+     "headline": "Masernausbruch in Basel: 73 Personen in Quarantäne",
+     "summary": "Über 350 Personen hatten Kontakt zu den drei Erkrankten, 73 davon müssen in Quarantäne.",
+     "detail": "Über 350 Personen hatten Kontakt zu den drei Erkrankten, 73 davon müssen in Quarantäne.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Schweiz",
+   "items": [
+    {
+     "headline": "Parmelin spricht zum Abschied vom «Verschleiss der Macht»",
+     "summary": "Der scheidende Bundespräsident beantwortete im Radio Publikumsfragen und gab seinem Nachfolger einen Rat.",
+     "detail": "Der scheidende Bundespräsident beantwortete im Radio Publikumsfragen und gab seinem Nachfolger einen Rat.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/dialog/bundespraesident-zieht-bilanz-guy-parmelin-spricht-zum-abschied-vom-verschleiss-der-macht",
+     "important": false
+    },
+    {
+     "headline": "Symbolische Schlüsselübergabe zwischen Parmelin und Chiesa",
+     "summary": "Der neu gewählte Bundesrat erhält einen Schlüssel aus dem 3D-Drucker und einen Experimentierkasten.",
+     "detail": "Der neu gewählte Bundesrat erhält einen Schlüssel aus dem 3D-Drucker und einen Experimentierkasten.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-symbolische-schluesseluebergabe-zwischen-parmelin-und-chiesa",
+     "important": false
+    },
+    {
+     "headline": "Kanton Waadt startet erstmals ohne Budget ins neue Jahr",
+     "summary": "Nach fast 50 Stunden Debatte scheiterte das Budget im Waadtländer Parlament, zwei Stimmen fehlten.",
+     "detail": "Nach fast 50 Stunden Debatte scheiterte das Budget im Waadtländer Parlament, zwei Stimmen fehlten.",
+     "source": "SRF News",
+     "url": "https://www.srf.ch/news/schweiz/gescheiterte-sparplaene-kanton-waadt-startet-erstmals-ohne-budget-ins-neue-jahr",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Sport",
+   "items": []
+  },
+  {
+   "title": "Region TG/SG",
+   "items": []
+  },
+  {
+   "title": "Luftfahrt",
+   "items": [
+    {
+     "headline": "Swiss zahlt höchstens 500 statt 2000 Franken Weihnachtsprämie",
+     "summary": "Die Airline nennt unter anderem die wirtschaftliche Lage als Grund.",
+     "detail": "Swiss zahlt dieses Jahr höchstens 500 Franken statt der 2000 Franken von vor zwei Jahren. Die Airline nennt unter anderem die wirtschaftliche Lage als Grund.",
+     "source": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/airlines/500-statt-2000-franken-swiss-spart-auch-bei-der-weihnachtspraemie/81q1rph",
+     "important": false
+    },
+    {
+     "headline": "Pilot erkrankt: Swiss-A330 landet ungeplant in Baku",
+     "summary": "Der Flug von Delhi nach Zürich wurde wegen eines erkrankten Piloten umgeleitet.",
+     "detail": "Ein Swiss-A330 auf dem Weg von Delhi nach Zürich landete ungeplant in Baku, weil ein Pilot erkrankte. Der Rückflug nach Zürich ging ohne die 220 Fluggäste, aber mit dem erkrankten Piloten.",
+     "source": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/sicherheit/pilot-erkrankt-waehrend-flug-airbus-a330-von-swiss-muss-ungeplant-in-baku-landen/ygt7ym2",
+     "important": false
+    },
+    {
+     "headline": "Gepäckchaos am Flughafen Düsseldorf",
+     "summary": "Eine Störung an den Gepäckprüfanlagen der Bundespolizei liess Passagiere ohne Koffer abfliegen; sie ist inzwischen behoben.",
+     "detail": "Eine Störung an den Gepäckprüfanlagen der Bundespolizei liess Passagiere ohne Koffer abfliegen; sie ist inzwischen behoben.",
+     "source": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/flughaefen/gepaeckchaos-am-flughafen-duesseldorf-passagiere-muessen-ohne-ihre-koffer-in-die/n0cctvt",
+     "important": false
+    }
+   ]
+  },
+  {
+   "title": "Entwicklungen",
+   "items": []
+  }
+ ]
+}
